@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lotus365 is India's most trusted online gaming and sports betting platform. Get your Lotus365 ID, register via WhatsApp, and enjoy the original Lotus 365 experience.">
+<meta name="keywords" content="Lotus365, Lotus 365, Lotus365id, Lotus365 ID, Lotus 365 original, Lotus 365 WhatsApp ID">
+<title>Lotus365 – India's #1 Online Gaming & Betting Platform</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700;900&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --green: #056512;
+    --green-dark: #033d0b;
+    --green-mid: #078a19;
+    --green-light: #e8f5e9;
+    --gold: #fde227;
+    --gold-dark: #c9b200;
+    --white: #ffffff;
+    --off-white: #f9fdf9;
+    --text-dark: #0d1f0f;
+    --text-muted: #3a5c3d;
+    --border: rgba(5, 101, 18, 0.18);
+  }
+
+  body {
+    font-family: 'Roboto', sans-serif;
+    background: var(--off-white);
+    color: var(--text-dark);
+    line-height: 1.6;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--green-dark);
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 68px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid var(--gold);
+  }
+
+  .logo {
+    font-family: 'Roboto Slab', serif;
+    font-size: 1.7rem;
+    font-weight: 900;
+    color: var(--gold);
+    text-decoration: none;
+    letter-spacing: -0.5px;
+  }
+
+  .logo span { color: var(--white); }
+
+  nav { display: flex; gap: 28px; }
+
+  nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    opacity: 0.9;
+    transition: color 0.2s;
+  }
+
+  nav a:hover { color: var(--gold); opacity: 1; }
+
+  .nav-cta {
+    background: var(--gold);
+    color: var(--green-dark) !important;
+    font-weight: 700 !important;
+    padding: 8px 20px;
+    border-radius: 6px;
+    opacity: 1 !important;
+  }
+
+  .nav-cta:hover { background: #ffe900; }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 60%, #078a19 100%);
+    color: var(--white);
+    padding: 90px 5% 80px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='30' cy='30' r='1.5' fill='rgba(253,226,39,0.12)'/%3E%3C/svg%3E") repeat;
+    pointer-events: none;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(253, 226, 39, 0.15);
+    border: 1px solid rgba(253, 226, 39, 0.5);
+    color: var(--gold);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border-radius: 30px;
+    margin-bottom: 24px;
+  }
+
+  .hero h1 {
+    font-family: 'Roboto Slab', serif;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    font-weight: 900;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    max-width: 820px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero h1 .highlight { color: var(--gold); }
+
+  .hero p {
+    font-size: 1.1rem;
+    opacity: 0.88;
+    max-width: 620px;
+    margin: 0 auto 36px;
+    line-height: 1.7;
+  }
+
+  .hero-btns {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--green-dark);
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 14px 34px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 0.15s, background 0.15s;
+    display: inline-block;
+  }
+
+  .btn-primary:hover { background: #ffe900; transform: translateY(-2px); }
+
+  .btn-outline {
+    border: 2px solid rgba(255,255,255,0.6);
+    color: var(--white);
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 13px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: border-color 0.15s, background 0.15s;
+    display: inline-block;
+  }
+
+  .btn-outline:hover { border-color: var(--gold); background: rgba(253,226,39,0.08); }
+
+  .hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+  }
+
+  .hero-stat { text-align: center; }
+  .hero-stat .num {
+    font-family: 'Roboto Slab', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--gold);
+    display: block;
+  }
+  .hero-stat .lbl {
+    font-size: 0.82rem;
+    opacity: 0.75;
+    letter-spacing: 0.5px;
+  }
+
+  /* ── SECTION SHARED ── */
+  section { padding: 72px 5%; }
+  .section-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--green);
+    margin-bottom: 10px;
+  }
+  .section-title {
+    font-family: 'Roboto Slab', serif;
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+    font-weight: 800;
+    color: var(--text-dark);
+    line-height: 1.2;
+    margin-bottom: 14px;
+  }
+  .section-sub {
+    font-size: 1rem;
+    color: var(--text-muted);
+    max-width: 600px;
+    line-height: 1.7;
+  }
+  .section-head { margin-bottom: 40px; }
+
+  /* ── INTRO BAND ── */
+  .intro-band {
+    background: var(--white);
+    border-top: 3px solid var(--gold);
+  }
+  .intro-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .intro-inner p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 18px;
+  }
+  .intro-inner a { color: var(--green); font-weight: 600; text-decoration: none; }
+  .intro-inner a:hover { text-decoration: underline; }
+
+  /* ── ID CARDS GRID ── */
+  .id-section { background: var(--off-white); }
+  .id-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .id-card {
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 24px;
+    transition: box-shadow 0.2s, transform 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .id-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--green);
+  }
+
+  .id-card:hover { box-shadow: 0 8px 28px rgba(5,101,18,0.12); transform: translateY(-3px); }
+
+  .id-card-icon {
+    width: 48px; height: 48px;
+    background: var(--green-light);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 16px;
+    font-size: 1.4rem;
+  }
+
+  .id-card h3 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--text-dark);
+  }
+
+  .id-card h3 a {
+    color: var(--text-dark);
+    text-decoration: none;
+  }
+  .id-card h3 a:hover { color: var(--green); text-decoration: underline; }
+
+  .id-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.65;
+    margin-bottom: 16px;
+  }
+
+  .id-card .card-link {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--green);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .id-card .card-link:hover { text-decoration: underline; }
+  .id-card .card-link::after { content: '→'; }
+
+  /* ── WHATSAPP SECTION ── */
+  .whatsapp-sec {
+    background: var(--green-dark);
+    color: var(--white);
+  }
+
+  .wa-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  @media (max-width: 700px) { .wa-inner { grid-template-columns: 1fr; gap: 36px; } }
+
+  .wa-left .section-label { color: var(--gold); }
+  .wa-left .section-title { color: var(--white); }
+  .wa-left .section-sub { color: rgba(255,255,255,0.75); max-width: 100%; }
+
+  .wa-steps { list-style: none; margin-top: 28px; }
+  .wa-steps li {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin-bottom: 20px;
+  }
+  .wa-step-num {
+    background: var(--gold);
+    color: var(--green-dark);
+    font-weight: 800;
+    font-size: 0.85rem;
+    width: 30px; height: 30px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .wa-steps li p {
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.6;
+  }
+  .wa-steps li p strong { color: var(--white); font-weight: 600; }
+  .wa-steps li p a { color: var(--gold); text-decoration: none; }
+  .wa-steps li p a:hover { text-decoration: underline; }
+
+  .wa-right {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(253,226,39,0.2);
+    border-radius: 16px;
+    padding: 32px 28px;
+    text-align: center;
+  }
+  .wa-right .wa-logo {
+    font-family: 'Roboto Slab', serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+  .wa-right .wa-tag { font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-bottom: 28px; }
+
+  .wa-btn {
+    display: block;
+    background: #25d366;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 13px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-bottom: 14px;
+    transition: background 0.2s;
+  }
+  .wa-btn:hover { background: #1ebe5c; }
+
+  .wa-btn-sec {
+    display: block;
+    border: 1.5px solid rgba(253,226,39,0.45);
+    color: var(--gold);
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .wa-btn-sec:hover { background: rgba(253,226,39,0.1); }
+
+  /* ── ORIGINAL SECTION ── */
+  .original-sec { background: var(--white); }
+  .original-inner { max-width: 900px; margin: 0 auto; }
+
+  .orig-banner {
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+    border-radius: 14px;
+    padding: 44px 44px 44px 54px;
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    flex-wrap: wrap;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .orig-banner::after {
+    content: '✦';
+    position: absolute;
+    right: 180px; top: 16px;
+    font-size: 3rem;
+    color: rgba(253,226,39,0.15);
+    pointer-events: none;
+  }
+
+  .orig-text .eyebrow {
+    font-size: 0.78rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .orig-text h3 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 1.55rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+    line-height: 1.25;
+  }
+
+  .orig-text p {
+    font-size: 0.95rem;
+    opacity: 0.82;
+    line-height: 1.65;
+    max-width: 480px;
+  }
+
+  .orig-text p a { color: var(--gold); text-decoration: none; font-weight: 600; }
+  .orig-text p a:hover { text-decoration: underline; }
+
+  .orig-cta { flex-shrink: 0; }
+
+  /* ── FEATURES ── */
+  .features-sec { background: var(--off-white); }
+
+  .feat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .feat-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px 20px;
+    text-align: center;
+  }
+
+  .feat-icon {
+    font-size: 2rem;
+    margin-bottom: 14px;
+    display: block;
+  }
+
+  .feat-card h4 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+  }
+
+  .feat-card p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* ── TRUST BAND ── */
+  .trust-band {
+    background: var(--white);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 32px 5%;
+  }
+
+  .trust-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+  }
+
+  .trust-item {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .trust-item .trust-num {
+    display: block;
+    font-family: 'Roboto Slab', serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--green);
+    margin-bottom: 2px;
+  }
+
+  /* ── KEYWORD LINKS SECTION ── */
+  .keyword-sec { background: var(--off-white); }
+  .keyword-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+
+  .kw-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 18px;
+    text-decoration: none;
+    color: var(--text-dark);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: border-color 0.15s, background 0.15s;
+  }
+
+  .kw-link:hover {
+    border-color: var(--green);
+    background: var(--green-light);
+    color: var(--green-dark);
+  }
+
+  .kw-link::after {
+    content: '↗';
+    font-size: 0.85rem;
+    color: var(--green);
+    opacity: 0.6;
+  }
+
+  /* ── FAQ ── */
+  .faq-sec { background: var(--white); }
+  .faq-inner { max-width: 800px; margin: 0 auto; }
+
+  details {
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
+  }
+
+  summary {
+    font-family: 'Roboto Slab', serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--text-dark);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  summary::after {
+    content: '+';
+    font-size: 1.3rem;
+    color: var(--green);
+    flex-shrink: 0;
+    transition: transform 0.2s;
+    font-weight: 400;
+  }
+
+  details[open] summary::after { content: '−'; }
+
+  .faq-body {
+    padding-top: 12px;
+    font-size: 0.93rem;
+    color: var(--text-muted);
+    line-height: 1.75;
+  }
+
+  .faq-body a { color: var(--green); font-weight: 600; text-decoration: none; }
+  .faq-body a:hover { text-decoration: underline; }
+
+  /* ── FOOTER CTA ── */
+  .footer-cta {
+    background: var(--gold);
+    padding: 60px 5%;
+    text-align: center;
+  }
+
+  .footer-cta h2 {
+    font-family: 'Roboto Slab', serif;
+    font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+    font-weight: 900;
+    color: var(--green-dark);
+    margin-bottom: 14px;
+  }
+
+  .footer-cta p {
+    font-size: 1rem;
+    color: var(--green);
+    margin-bottom: 28px;
+  }
+
+  .footer-cta p a { color: var(--green-dark); font-weight: 700; text-decoration: none; }
+  .footer-cta p a:hover { text-decoration: underline; }
+
+  .cta-btns {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .cta-green {
+    background: var(--green-dark);
+    color: var(--white);
+    font-weight: 700;
+    padding: 14px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+  }
+  .cta-green:hover { background: var(--green); }
+
+  .cta-border {
+    border: 2px solid var(--green-dark);
+    color: var(--green-dark);
+    font-weight: 600;
+    padding: 13px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+  }
+  .cta-border:hover { background: rgba(5,101,18,0.08); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--green-dark);
+    color: rgba(255,255,255,0.65);
+    padding: 36px 5%;
+    text-align: center;
+    font-size: 0.83rem;
+    line-height: 1.7;
+  }
+
+  footer a { color: var(--gold); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  footer .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    header { padding: 0 4%; }
+    nav { display: none; }
+    .hero-stats { gap: 28px; }
+    .orig-banner { padding: 32px 28px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <a href="https://lotuss365.io/" class="logo">Lotus<span>365</span></a>
+  <nav>
+    <a href="https://lotuss365.io/lotus365id/">Get Your ID</a>
+    <a href="https://lotuss365.io/whatsapp-id/">WhatsApp</a>
+    <a href="https://lotuss365.io/lotus365original/">Original</a>
+    <a href="https://lotuss365.io/" class="nav-cta">Join Now</a>
+  </nav>
+</header>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero-badge">India's #1 Online Gaming Platform</div>
+  <h1>
+    Welcome to <span class="highlight"><a href="https://lotuss365.io/" style="color:inherit;text-decoration:none;">Lotus 365</a></span><br>
+    Bet Smarter. Win Bigger.
+  </h1>
+  <p>
+    India's most trusted online gaming and sports betting platform. Get your
+    <a href="https://lotuss365.io/lotus365id/" style="color:var(--gold);font-weight:600;">Lotus365 ID</a>
+    today and experience the thrill of cricket, casino, and live sports betting — safe, fast, and fair.
+  </p>
+  <div class="hero-btns">
+    <a href="https://lotuss365.io/" class="btn-primary">Create Account Free</a>
+    <a href="https://lotuss365.io/whatsapp-id/" class="btn-outline">Register via WhatsApp</a>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><span class="num">5M+</span><span class="lbl">Active Players</span></div>
+    <div class="hero-stat"><span class="num">500+</span><span class="lbl">Games & Markets</span></div>
+    <div class="hero-stat"><span class="num">24/7</span><span class="lbl">Live Support</span></div>
+    <div class="hero-stat"><span class="num">₹1 Cr+</span><span class="lbl">Paid Out Daily</span></div>
+  </div>
+</section>
+
+<!-- ══ INTRO ══ -->
+<section class="intro-band">
+  <div class="intro-inner">
+    <p class="section-label" style="text-align:center;">Who We Are</p>
+    <h2 class="section-title" style="text-align:center;margin-bottom:24px;">
+      The <a href="https://lotuss365.io/" style="color:var(--green);text-decoration:none;">Lotus365</a> Story
+    </h2>
+    <p>
+      <a href="https://lotuss365.io/">Lotus 365</a> is a premier online gaming destination built specifically for the Indian market. Whether you are a cricket enthusiast looking to wager on IPL, a casino fan chasing live roulette action, or a sports bettor tracking football odds — <a href="https://lotuss365.io/lotus365original/">Lotus 365 original</a> brings it all under one roof.
+    </p>
+    <p>
+      Founded on the principles of transparency, fast payouts, and player security, we've grown to become one of India's most recognised betting brands. Getting started is simple: create your <a href="https://lotuss365.io/lotus365id/">Lotus365 ID</a> in minutes, or reach us instantly via <a href="https://lotuss365.io/lotus-365-whatsapp-id/">Lotus 365 WhatsApp</a>.
+    </p>
+  </div>
+</section>
+
+<!-- ══ ID CARDS ══ -->
+<section class="id-section">
+  <div class="section-head" style="text-align:center; max-width:700px; margin:0 auto 40px;">
+    <p class="section-label">Your Gateway</p>
+    <h2 class="section-title">Get Your Lotus365 ID</h2>
+    <p class="section-sub" style="margin:0 auto;">
+      Every player journey begins with a single ID. Choose how you want to register and start playing within minutes.
+    </p>
+  </div>
+  <div class="id-grid">
+
+    <div class="id-card">
+      <div class="id-card-icon">🎯</div>
+      <h3><a href="https://lotuss365.io/lotus365id/">Lotus365 ID</a></h3>
+      <p>Your permanent player account giving you access to all games, markets, bonuses, and withdrawal facilities on the platform.</p>
+      <a href="https://lotuss365.io/lotus365id/" class="card-link">Get Lotus365 ID</a>
+    </div>
+
+    <div class="id-card">
+      <div class="id-card-icon">🪪</div>
+      <h3><a href="https://lotuss365.io/lotuss365-id/">Lotus 365 ID</a></h3>
+      <p>Create your verified Lotus 365 ID with a simple KYC process and enjoy instant deposits and secure payouts straight to your bank.</p>
+      <a href="https://lotuss365.io/lotuss365-id/" class="card-link">Create Lotus 365 ID</a>
+    </div>
+
+    <div class="id-card">
+      <div class="id-card-icon">🆔</div>
+      <h3><a href="https://lotuss365.io/lotus365-id/">Lotus365 id</a></h3>
+      <p>New to online betting? Register for your Lotus365 id today — zero joining fee, instant setup, and a welcome bonus on your first deposit.</p>
+      <a href="https://lotuss365.io/lotus365-id/" class="card-link">Register Now</a>
+    </div>
+
+    <div class="id-card">
+      <div class="id-card-icon">📱</div>
+      <h3><a href="https://lotuss365.io/whatsapp-id/">Lotus 365 WhatsApp</a></h3>
+      <p>Prefer messaging over forms? Register your account directly via WhatsApp — our team creates your ID and has you playing within minutes.</p>
+      <a href="https://lotuss365.io/whatsapp-id/" class="card-link">Register via WhatsApp</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ WHATSAPP REGISTRATION ══ -->
+<section class="whatsapp-sec">
+  <div class="wa-inner">
+    <div class="wa-left">
+      <p class="section-label">Instant Registration</p>
+      <h2 class="section-title">Register Your <a href="https://lotuss365.io/lotus-365-whatsapp-id/" style="color:var(--gold);text-decoration:none;">Lotus 365 WhatsApp ID</a> in 3 Steps</h2>
+      <p class="section-sub">
+        The fastest way to create your account. No forms, no waiting — just send a message and you're in.
+      </p>
+      <ul class="wa-steps">
+        <li>
+          <div class="wa-step-num">1</div>
+          <p><strong>Save our WhatsApp number</strong> — visit <a href="https://lotuss365.io/lotus-365-whatsapp-id/">Lotus 365 WhatsApp ID</a> page and tap the number to save it directly to your contacts.</p>
+        </li>
+        <li>
+          <div class="wa-step-num">2</div>
+          <p><strong>Send "Register"</strong> — message us on WhatsApp and our 24/7 team will respond within seconds with your ID creation form.</p>
+        </li>
+        <li>
+          <div class="wa-step-num">3</div>
+          <p><strong>Start playing</strong> — complete your details, make your first deposit, and explore 500+ games with your new <a href="https://lotuss365.io/whatsapp-id/">Lotus 365 WhatsApp</a> account.</p>
+        </li>
+      </ul>
+    </div>
+    <div class="wa-right">
+      <div class="wa-logo">Lotus365</div>
+      <div class="wa-tag">WhatsApp Registration Service</div>
+      <a href="https://lotuss365.io/lotus-365-whatsapp-id/" class="wa-btn">📲 Get WhatsApp ID Now</a>
+      <a href="https://lotuss365.io/whatsapp-id/" class="wa-btn-sec">View WhatsApp Guide →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ORIGINAL ══ -->
+<section class="original-sec">
+  <div class="original-inner">
+    <div class="section-head">
+      <p class="section-label">Authenticity Matters</p>
+      <h2 class="section-title">Always Play on the <a href="https://lotuss365.io/lotus365original/" style="color:var(--green);text-decoration:none;">Lotus 365 Original</a></h2>
+      <p class="section-sub">
+        Imitation platforms are everywhere. Here's how to identify the real, licensed original.
+      </p>
+    </div>
+    <div class="orig-banner">
+      <div class="orig-text">
+        <div class="eyebrow">Official Platform</div>
+        <h3>The One &amp; Only<br><a href="https://lotuss365.io/lotus365original/" style="color:var(--gold);text-decoration:none;">Lotus 365 Original</a></h3>
+        <p>
+          The genuine <a href="https://lotuss365.io/lotus365-original/">Lotus 365 original</a> platform offers licensed, regulated gameplay with RNG-certified casino games, official cricket odds, and full-encryption payment gateways. Always verify the URL is <strong>lotuss365.io</strong> before logging in to protect your funds.
+        </p>
+      </div>
+      <div class="orig-cta">
+        <a href="https://lotuss365.io/lotus365original/" class="btn-primary" style="white-space:nowrap;">Play Original →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURES ══ -->
+<section class="features-sec">
+  <div class="section-head" style="text-align:center; max-width:700px; margin:0 auto 40px;">
+    <p class="section-label">Why Choose Us</p>
+    <h2 class="section-title">Everything a Bettor Needs</h2>
+  </div>
+  <div class="feat-grid" style="max-width:1000px;margin:0 auto;">
+    <div class="feat-card">
+      <span class="feat-icon">🏏</span>
+      <h4>Live Cricket Betting</h4>
+      <p>Ball-by-ball odds on IPL, Test, T20I and international tournaments with the fastest line updates.</p>
+    </div>
+    <div class="feat-card">
+      <span class="feat-icon">🎰</span>
+      <h4>Live Casino</h4>
+      <p>Real dealers, live roulette, baccarat, blackjack, and teen patti available around the clock.</p>
+    </div>
+    <div class="feat-card">
+      <span class="feat-icon">💸</span>
+      <h4>Instant Withdrawals</h4>
+      <p>UPI, IMPS, and bank transfer withdrawals processed within 30 minutes, every time.</p>
+    </div>
+    <div class="feat-card">
+      <span class="feat-icon">🔒</span>
+      <h4>Bank-Grade Security</h4>
+      <p>256-bit SSL encryption protects your account, transactions, and personal data at all times.</p>
+    </div>
+    <div class="feat-card">
+      <span class="feat-icon">🎁</span>
+      <h4>Daily Bonuses</h4>
+      <p>Welcome bonus, reload offers, referral rewards, and weekly cashback for active players.</p>
+    </div>
+    <div class="feat-card">
+      <span class="feat-icon">📞</span>
+      <h4>24/7 Support</h4>
+      <p>WhatsApp, live chat, and phone support available at all hours — in Hindi and English.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TRUST BAND ══ -->
+<div class="trust-band">
+  <div class="trust-inner">
+    <div class="trust-item"><span class="trust-num">5M+</span>Registered Players</div>
+    <div class="trust-item"><span class="trust-num">₹500Cr+</span>Total Payouts</div>
+    <div class="trust-item"><span class="trust-num">99.9%</span>Uptime Guarantee</div>
+    <div class="trust-item"><span class="trust-num">3 Min</span>Avg. Withdrawal</div>
+  </div>
+</div>
+
+<!-- ══ KEYWORD LINKS ══ -->
+<section class="keyword-sec">
+  <div class="section-head" style="text-align:center; max-width:700px; margin:0 auto 36px;">
+    <p class="section-label">Quick Access</p>
+    <h2 class="section-title">All Lotus365 Pages</h2>
+    <p class="section-sub" style="margin:0 auto;">Navigate directly to the page you need.</p>
+  </div>
+  <div class="keyword-grid">
+    <a href="https://lotuss365.io/" class="kw-link">Lotus 365 – Home</a>
+    <a href="https://lotuss365.io/lotus365id/" class="kw-link">lotus365id</a>
+    <a href="https://lotuss365.io/lotuss365-id/" class="kw-link">Lotus 365 id</a>
+    <a href="https://lotuss365.io/lotus365-id/" class="kw-link">Lotus365 id</a>
+    <a href="https://lotuss365.io/lotus365original/" class="kw-link">Lotus 365original</a>
+    <a href="https://lotuss365.io/lotus365-original/" class="kw-link">Lotus 365 original</a>
+    <a href="https://lotuss365.io/lotus-365-whatsapp-id/" class="kw-link">Lotus 365 whatsapp id</a>
+    <a href="https://lotuss365.io/whatsapp-id/" class="kw-link">Lotus 365 whatsapp</a>
+  </div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section class="faq-sec">
+  <div class="section-head" style="max-width:800px;margin:0 auto 36px;">
+    <p class="section-label">Common Questions</p>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+  </div>
+  <div class="faq-inner">
+
+    <details>
+      <summary>What is Lotus365 and how do I get started?</summary>
+      <div class="faq-body">
+        <a href="https://lotuss365.io/">Lotus365</a> is India's leading online gaming and sports betting platform. To get started, simply visit our homepage, click "Create Account," and follow the steps to register your <a href="https://lotuss365.io/lotus365id/">Lotus365 ID</a>. The entire process takes under three minutes.
+      </div>
+    </details>
+
+    <details>
+      <summary>How can I create my Lotus 365 ID?</summary>
+      <div class="faq-body">
+        You have two options. Register directly on our website at the <a href="https://lotuss365.io/lotuss365-id/">Lotus 365 ID page</a>, or for the fastest experience, contact us through our <a href="https://lotuss365.io/lotus-365-whatsapp-id/">Lotus 365 WhatsApp ID</a> service and an agent will create your account in real time.
+      </div>
+    </details>
+
+    <details>
+      <summary>What is the Lotus 365 WhatsApp registration?</summary>
+      <div class="faq-body">
+        Our <a href="https://lotuss365.io/whatsapp-id/">Lotus 365 WhatsApp</a> service lets you register, deposit, and get support without ever visiting the website. Simply message our WhatsApp number and our 24/7 team will handle the rest. Visit the <a href="https://lotuss365.io/lotus-365-whatsapp-id/">Lotus 365 WhatsApp ID</a> page for the contact number.
+      </div>
+    </details>
+
+    <details>
+      <summary>How do I know I am on the Lotus 365 original site?</summary>
+      <div class="faq-body">
+        The <a href="https://lotuss365.io/lotus365original/">Lotus 365 original</a> domain is <strong>lotuss365.io</strong>. Always double-check the URL in your browser before logging in. The genuine <a href="https://lotuss365.io/lotus365-original/">Lotus 365 original</a> site will always display a secure padlock (HTTPS) in the address bar.
+      </div>
+    </details>
+
+    <details>
+      <summary>What games and sports can I bet on?</summary>
+      <div class="faq-body">
+        <a href="https://lotuss365.io/">Lotus 365</a> covers cricket (IPL, international), football, kabaddi, tennis, horse racing, and virtual sports. Our casino section includes live dealer games, slots, roulette, and more.
+      </div>
+    </details>
+
+    <details>
+      <summary>How fast are withdrawals processed?</summary>
+      <div class="faq-body">
+        Most withdrawal requests are processed within 30 minutes via UPI or IMPS. Bank transfers may take up to 4 hours. There are no withdrawal fees on <a href="https://lotuss365.io/">Lotus 365</a>.
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<!-- ══ FOOTER CTA ══ -->
+<section class="footer-cta">
+  <h2>Ready to Play on <a href="https://lotuss365.io/">Lotus 365</a>?</h2>
+  <p>
+    Join millions of players on the <a href="https://lotuss365.io/lotus365original/">Lotus 365 original</a> platform. 
+    Get your <a href="https://lotuss365.io/lotus365id/">Lotus365 ID</a> in minutes.
+  </p>
+  <div class="cta-btns">
+    <a href="https://lotuss365.io/" class="cta-green">Create Free Account</a>
+    <a href="https://lotuss365.io/lotus-365-whatsapp-id/" class="cta-border">Register via WhatsApp</a>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-links">
+    <a href="https://lotuss365.io/">Home</a>
+    <a href="https://lotuss365.io/lotus365id/">lotus365id</a>
+    <a href="https://lotuss365.io/lotuss365-id/">Lotus 365 id</a>
+    <a href="https://lotuss365.io/lotus365-id/">Lotus365 id</a>
+    <a href="https://lotuss365.io/lotus365original/">Lotus 365original</a>
+    <a href="https://lotuss365.io/lotus365-original/">Lotus 365 original</a>
+    <a href="https://lotuss365.io/lotus-365-whatsapp-id/">Lotus 365 WhatsApp ID</a>
+    <a href="https://lotuss365.io/whatsapp-id/">Lotus 365 WhatsApp</a>
+  </div>
+  <p>© 2025 <a href="https://lotuss365.io/">Lotus365</a> – lotuss365.io. All rights reserved.</p>
+  <p style="margin-top:8px; font-size:0.78rem; opacity:0.55;">
+    18+ only. Online gaming involves financial risk. Play responsibly. Terms &amp; conditions apply.
+  </p>
+</footer>
+
+</body>
+</html>
